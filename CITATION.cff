@@ -48,3 +48,39 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.20383744"
     description: "Companion Zenodo record: dataset, annotations, derived features, and trained model weights."
+preferred-citation:
+  type: article
+  title: "Three-stage computer-vision pipeline for ovarian carcinoma diagnosis from transvaginal ultrasound in postmenopausal women"
+  authors:
+    - family-names: Aviv
+      given-names: Omer
+      affiliation: "Ben-Gurion University of the Negev"
+    - family-names: Brilant
+      given-names: Amit
+      affiliation: "Ben-Gurion University of the Negev"
+    - family-names: Hoffer
+      given-names: Oshrit
+      affiliation: "Afeka Tel-Aviv Academic College of Engineering"
+    - family-names: Vetcher
+      given-names: Omer
+      affiliation: "Afeka Tel-Aviv Academic College of Engineering"
+    - family-names: Yitzhak
+      given-names: Shai
+      affiliation: "Afeka Tel-Aviv Academic College of Engineering"
+    - family-names: Ghanayem
+      given-names: Nagham
+      affiliation: "Meir Medical Center"
+    - family-names: Markovitch
+      given-names: Ofer
+      affiliation: "Meir Medical Center"
+    - family-names: Hadar
+      given-names: Ofer
+      affiliation: "Ben-Gurion University of the Negev"
+  journal: "PLOS Digital Health"
+  year: 2026
+  volume: 5
+  issue: 12
+  start: e0001890
+  date-published: "2026-12-22"
+  doi: "10.1371/journal.pdig.0001890"
+  url: "https://doi.org/10.1371/journal.pdig.0001890"

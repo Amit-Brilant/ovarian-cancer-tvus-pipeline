@@ -5,6 +5,7 @@
 **A three-stage computer-vision pipeline that reads the examination the way a gynaecologist does:
 triage the frame, find the lesion, then characterise it.**
 
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1371%2Fjournal.pdig.0001890-1E3A8A.svg)](https://doi.org/10.1371/journal.pdig.0001890)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-ee4c2c.svg)](https://pytorch.org/)
@@ -37,8 +38,8 @@ A patient is called by the majority vote of their frames, ties resolved as malig
 | **III Configuration 6, test, patient level** | **Accuracy / AUC** | **0.952 / 0.964** |
 
 Configuration 6 missed no malignant case in the reported run. The test cohort is 21 patients, so most of
-these differences are not statistically significant; the manuscript gives every confidence interval and
-paired test.
+these differences are not statistically significant; the
+[paper](https://doi.org/10.1371/journal.pdig.0001890) gives every confidence interval and paired test.
 
 ---
 
@@ -151,14 +152,22 @@ Ofer Hadar.
 
 ## Citation
 
+Aviv O, Brilant A, Hoffer O, Vetcher O, Yitzhak S, Ghanayem N, et al. (2026) Three-stage computer-vision
+pipeline for ovarian carcinoma diagnosis from transvaginal ultrasound in postmenopausal women. *PLOS Digital
+Health* 5(12): e0001890. <https://doi.org/10.1371/journal.pdig.0001890>
+
 ```bibtex
 @article{Brilant2026OvarianTVUS,
   title   = {Three-stage computer-vision pipeline for ovarian carcinoma diagnosis from transvaginal
              ultrasound in postmenopausal women},
   author  = {Aviv, Omer and Brilant, Amit and Hoffer, Oshrit and Vetcher, Omer and Yitzhak, Shai and
              Ghanayem, Nagham and Markovitch, Ofer and Hadar, Ofer},
-  journal = {PLOS Digital Health (under revision)},
-  year    = {2026}
+  journal = {PLOS Digital Health},
+  year    = {2026},
+  volume  = {5},
+  number  = {12},
+  pages   = {e0001890},
+  doi     = {10.1371/journal.pdig.0001890}
 }
 ```
 
